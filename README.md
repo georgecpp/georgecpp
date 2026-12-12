@@ -1,7 +1,7 @@
 <h1 align="center">Hello there 👋, I'm George Andronache</h1>
 
 
-- 👨‍💻 I’m currently working as an Android SDET II @ **CrowdStrike** in Falcon Mobile Sensor team (ETDR).
+- 👨‍💻 I’m currently working as an Android SDET II @**CrowdStrike** for Falcon Mobile Sensor - Endpoint Threat Detection and Response (ETDR) for Mobile.
   
 - 📚 I'm also a Teaching Assistant for the Mobile Development course at University Politehnica Bucharest where I conduct Android labs to 4th year Computer Science students. On a mission to bring hands-on industry experience to the classroom.
 
